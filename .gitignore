@@ -1,0 +1,12 @@
+# Data / artifacts (large binaries, not source)
+competition/dataset/kit/
+competition/dataset/assets/
+assets/menu_frames/
+runs/
+testbed/assets/
+testbed/dataset/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
